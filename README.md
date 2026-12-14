@@ -29,7 +29,7 @@ precious metal, base metal and nickel laterite projects in Asia and the Middle E
 flowchart LR
     A["<b>geotoolkit</b><br/>exploration data<br/>validation · QA/QC · geochemistry"] --> B["<b>minegeo</b><br/>mine geology<br/>kriging · grade control · reconciliation"]
     B --> C["<b>geomineplan</b><br/>mine design<br/>pit optimiser · pits · stopes · tunnels"]
-    C --> D["<b>geooperate</b> (coming soon)<br/>operations<br/>haulage simulation · fleet · P10/P50/P90"]
+    C --> D["<b>geooperate</b><br/>operations<br/>haulage simulation · fleet · P10/P50/P90"]
 ```
 
 | Project | What it does | Status |
@@ -37,6 +37,7 @@ flowchart LR
 | [**minegeo**](https://github.com/herawantomy/minegeo) | Daily mine geology in plain Python: drillhole QA/QC, desurvey, compositing, variograms and kriging, ore/waste digmaps, survey depletion, stockpiles and F1/F2/F3 reconciliation, with an offline browser app. Checked against 21 independent validation cases. | ![release](https://img.shields.io/github/v/release/herawantomy/minegeo?label=release) |
 | [**geomineplan**](https://github.com/herawantomy/geomineplan) | Interactive open-pit and underground design in 3D: drag a pit wall, a stope or a decline and see tonnes, EBITDA and red/yellow/green safety checks update. Exact pit optimiser (minimum cut, the same problem as Lerchs-Grossmann). | ![release](https://img.shields.io/github/v/release/herawantomy/geomineplan?label=release) |
 | [**geotoolkit**](https://github.com/herawantomy/geotoolkit) | Exploration and resource geology: drillhole database validation, CRM / blank / duplicate QA/QC with control charts, geochemistry, structural geology, resource-estimation checks and a 3D drillhole viewer. [Documentation](https://herawantomy.github.io/geotoolkit/) | ![release](https://img.shields.io/github/v/release/herawantomy/geotoolkit?label=release) |
+| [**geooperate**](https://github.com/herawantomy/geooperate) | Haulage simulation for open-pit and underground mines: trucks, diggers and LHDs on a 3D road or tunnel network, for one shift or a whole mining plan, with P10/P50/P90 results and an offline 3D replay in the browser. | ![release](https://img.shields.io/github/v/release/herawantomy/geooperate?label=release) |
 
 **Principles in every repo:** read-only on source data, results traceable back to the input, tests and CI on
 Windows and Linux, MIT licence. Results support - never replace - the judgement of the Competent Person.
