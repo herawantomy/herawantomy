@@ -1,4 +1,4 @@
-### Hi, I'm Tomy - resource geologist who turns drillhole data into defensible resources, and builds the tools to do it
+### Hi, I'm Tomy - resource geologist who turns geology data into defensible resources, and builds the tools to do it
 
 I work across the whole chain from the drill rig to the resource statement: exploration drillhole databases,
 assay QA/QC, geological modelling and Mineral Resource estimation reported under JORC 2012. Alongside that I write
