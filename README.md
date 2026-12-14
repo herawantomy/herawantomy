@@ -11,7 +11,7 @@ precious metal, base metal and nickel laterite projects in Asia and the Middle E
 
 #### How I can help
 
-| | |
+| Area | What I do |
 |---|---|
 | **Drillhole databases** | Design, clean-up and validation of SQL Server drillhole databases; import templates, survey and assay checks, audit trails |
 | **Assay QA/QC** | CRM, blank and duplicate programmes, control charts, batch accept/reject decisions, re-assay tracking |
