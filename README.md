@@ -5,7 +5,7 @@ assay QA/QC, geological modelling and Mineral Resource estimation reported under
 open-source Python that makes this work transparent, tested and able to run offline on an ordinary Windows PC.
 
 **Experience:** 3+ years resource geology · 3 years drillhole database management and QA/QC · 2+ years exploration ·
-precious metal, base metal and nickel laterite projects in Asia and the Middle East
+precious metal, base metal and nickel laterite projects in Southeast Asia and the Middle East
 
 ---
 
